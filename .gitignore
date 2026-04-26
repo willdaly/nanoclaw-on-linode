@@ -1,0 +1,19 @@
+.env
+.env.local
+.env.*.local
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
+
+# State / cache that may end up here during local testing
+state/
+mbta_cache/
